@@ -1,0 +1,10 @@
+Welcome to the EarthDayNetworks wiki!
+
+this will be a wiki about EarthDayNetwork Kathleen Rogers I appreciate your work and you have a human Earth sense of what to do with foreign affairs.
+Kathlene Rodgers; using foreign charter to get a network online bipartisan Mannape code in weir sea is not smart in way of natural planet 01 regard to the ethic of paragon in higher education of mission intelligence 123.
+the wiki is now ready to offer the Networks will be networking2* and Network2 without a minus in front of the network2 available git or gist in way of the accord to solve networking media director regard to the new funding allocation and oversight of Space Force.
+the networks mentioned in this wiki will be the play1 play2 and play3 local cosmos system wiki of uncommon federation in what seems to be a wonder of ignorance and is in fact smarter than a type-0 civilization regard to what is numbered first in foreign affairs as Life Out There.
+wiki: planetary refurbish will be the accord of humanity beyond our moon orbit and Clifford Algebra in regard to nearby space stations and platforms.
+wiki note: Geo Plat , Geo Plat a , Geo Plat n , Geo Plat m , Geo Plat I and any others after this note will be audible friendly to 3D4 orbital space and we the wikists ask you stop trying skew arc downward lead to granitic power in way of thermonuclear maximum power rate of a confused comment about Jim den an alien found in Alaska telling a Trump ID advisor there is a maximum power rate that will give unlimited power.
+wiki joke. more or less the thermobaric DC direct power Interior attempt in ITER beta regard gave me necrosis in the toes of my right foot and okie toe. is not what I consider to be above board intelligence.
+wiki thanks, hooray. net2 anon may disseminate this information to his hacker circle in my standard of bylaw2. Peace Up. -earth
